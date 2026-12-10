@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\caption{Sealed test sets, read once after the analysis was written: accuracy (\%, mean over seeds) of the noise-free network clean and at noise 0.1, the network trained at 0.1 clean and at 0.1, and the network trained at 0.2 at 0.2.}
+\label{tab:test}
+\footnotesize
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Cell & free, 0 & free, 0.1 & 0.1, 0 & 0.1, 0.1 & 0.2, 0.2 \\
+\midrule
+Level A, two-moons & 91.2 & 90.6 & 91.2 & 90.7 & 89.3 \\
+Level A, mixture & 83.5 & 82.6 & 84.0 & 83.3 & 82.9 \\
+Level B, MNIST & 98.3 & 98.2 & 98.3 & 98.3 & 98.1 \\
+Level C, CIFAR-10 & 70.5 & 67.8 & 70.3 & 68.8 & 65.9 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

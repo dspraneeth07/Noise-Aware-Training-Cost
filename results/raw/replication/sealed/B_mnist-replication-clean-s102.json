@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-replication-clean-s102",
+ "test_accuracy": {
+  "none@0.0": 0.9843000173568726,
+  "combined@0.1": 0.9826800107955933,
+  "combined@0.2": 0.9790600061416626
+ }
+}

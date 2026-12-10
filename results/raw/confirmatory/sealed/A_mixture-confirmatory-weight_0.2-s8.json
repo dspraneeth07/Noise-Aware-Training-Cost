@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-confirmatory-weight_0.2-s8",
+ "test_accuracy": {
+  "none@0.0": 0.8411499857902527,
+  "combined@0.1": 0.8353949964046479,
+  "combined@0.2": 0.8172949850559235
+ }
+}

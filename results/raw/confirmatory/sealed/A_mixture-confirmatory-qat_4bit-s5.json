@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-confirmatory-qat_4bit-s5",
+ "test_accuracy": {
+  "none@0.0": 0.834850013256073,
+  "combined@0.1": 0.8265850007534027,
+  "combined@0.2": 0.8017799973487854
+ }
+}

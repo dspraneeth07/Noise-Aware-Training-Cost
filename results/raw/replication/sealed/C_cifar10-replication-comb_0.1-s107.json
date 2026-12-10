@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-replication-comb_0.1-s107",
+ "test_accuracy": {
+  "none@0.0": 0.7074999809265137,
+  "combined@0.1": 0.6927000085512797,
+  "combined@0.2": 0.6397333343823751
+ }
+}

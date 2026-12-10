@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-long_x1.5-s3",
+ "test_accuracy": {
+  "none@0.0": 0.9833999872207642,
+  "combined@0.1": 0.9823400020599365,
+  "combined@0.2": 0.9802799940109252
+ }
+}

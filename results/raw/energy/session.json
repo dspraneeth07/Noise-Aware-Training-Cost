@@ -1,0 +1,84 @@
+{
+ "quiet": {
+  "waited_seconds": 130.01179337501526,
+  "load_percent_at_start": 6.4
+ },
+ "label": "DIRECT_CPU_ENERGY",
+ "source_tag": "measured_windows_emi_rapl_pkg",
+ "instrument": {
+  "source_tag": "measured_windows_emi_rapl_pkg",
+  "sensor": {
+   "name": "windows_emi_rapl_package0_pkg",
+   "source_tag": "measured_windows_emi_rapl_pkg",
+   "boundary": "CPU package RAPL domain; excludes DRAM, storage, network, discrete GPU, display and the power supply",
+   "units": "picowatt-hours",
+   "resolution_j": 3.6e-09,
+   "rollover": "64-bit accumulator; a backwards step raises TelemetryError",
+   "access": "readable without elevation on the tested machine",
+   "limitations": "RAPL is a model-assisted on-chip estimate. The OS refreshes the value on an irregular period. No external calibration here."
+  },
+  "valid": true,
+  "reasons": [],
+  "read_cost_s": 4.1667168089271295e-05,
+  "update_period_median_s": 0.007776200072839856,
+  "update_period_max_s": 0.008589600212872028,
+  "idle_w": 17.98442186796746,
+  "idle_sd_w": 1.311197972693284,
+  "load_w": 38.145145866308745,
+  "load_response_w": 20.160723998341286,
+  "sampler_overhead_w": 13.805821641473273,
+  "timer_resolution_s": 9.988434612751007e-08,
+  "foreign_cores_during_validation": 1.484036185419797
+ },
+ "boundary": "CPU package RAPL domain; excludes DRAM, storage, network, discrete GPU, display and the power supply",
+ "blocks": [
+  {
+   "block": 0,
+   "seed": 0,
+   "reference_cv": 0.05427730991114618,
+   "median_foreign_cores": 1.4247408199018328,
+   "idle_w": 18.44636900318541,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "block": 1,
+   "seed": 1,
+   "reference_cv": 0.036765350146035936,
+   "median_foreign_cores": 1.5905673678720114,
+   "idle_w": 19.00268314289332,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "block": 2,
+   "seed": 2,
+   "reference_cv": 0.02192839128134009,
+   "median_foreign_cores": 1.66359329875474,
+   "idle_w": 18.839925861245174,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "block": 3,
+   "seed": 3,
+   "reference_cv": 0.03680290646776617,
+   "median_foreign_cores": 1.2198385465269728,
+   "idle_w": 18.53346344969414,
+   "valid": true,
+   "reasons": []
+  },
+  {
+   "block": 4,
+   "seed": 4,
+   "reference_cv": 0.028792768148211557,
+   "median_foreign_cores": 1.4234834663906573,
+   "idle_w": 19.46510243853763,
+   "valid": true,
+   "reasons": []
+  }
+ ],
+ "valid_block_fraction": 1.0,
+ "valid": true,
+ "reasons": []
+}

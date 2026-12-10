@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-batch_small-s4",
+ "test_accuracy": {
+  "none@0.0": 0.6456999778747559,
+  "combined@0.1": 0.6234666705131531,
+  "combined@0.2": 0.5528333187103271
+ }
+}

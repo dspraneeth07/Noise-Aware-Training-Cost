@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture_hard-separation-clean-s7",
+ "test_accuracy": {
+  "none@0.0": 0.5589500069618225,
+  "combined@0.1": 0.5464150011539459,
+  "combined@0.2": 0.5055499911308289
+ }
+}

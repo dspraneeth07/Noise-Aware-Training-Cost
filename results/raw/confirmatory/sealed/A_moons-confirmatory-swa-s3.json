@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-swa-s3",
+ "test_accuracy": {
+  "none@0.0": 0.911899983882904,
+  "combined@0.1": 0.9062150001525879,
+  "combined@0.2": 0.8879750013351441
+ }
+}

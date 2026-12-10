@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-dropout_0.1_comb_0.1-s5",
+ "test_accuracy": {
+  "none@0.0": 0.9836000204086304,
+  "combined@0.1": 0.9830199956893921,
+  "combined@0.2": 0.9808399915695191
+ }
+}

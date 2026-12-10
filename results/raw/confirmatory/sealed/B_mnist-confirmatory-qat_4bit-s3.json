@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-qat_4bit-s3",
+ "test_accuracy": {
+  "none@0.0": 0.9821000099182129,
+  "combined@0.1": 0.9812600016593933,
+  "combined@0.2": 0.9782000064849854
+ }
+}

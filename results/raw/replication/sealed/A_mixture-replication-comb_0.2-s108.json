@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-replication-comb_0.2-s108",
+ "test_accuracy": {
+  "none@0.0": 0.8500999808311462,
+  "combined@0.1": 0.8456350088119506,
+  "combined@0.2": 0.8293049991130829
+ }
+}

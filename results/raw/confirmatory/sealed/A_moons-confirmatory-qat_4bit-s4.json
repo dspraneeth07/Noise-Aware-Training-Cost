@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-qat_4bit-s4",
+ "test_accuracy": {
+  "none@0.0": 0.9121999740600586,
+  "combined@0.1": 0.9053499877452851,
+  "combined@0.2": 0.8879949986934662
+ }
+}

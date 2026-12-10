@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-wd_x5-s0",
+ "test_accuracy": {
+  "none@0.0": 0.7365000247955322,
+  "combined@0.1": 0.701199988524119,
+  "combined@0.2": 0.5959333380063375
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-qat_4bit-s4",
+ "test_accuracy": {
+  "none@0.0": 0.6991000175476074,
+  "combined@0.1": 0.677566647529602,
+  "combined@0.2": 0.5956000089645386
+ }
+}

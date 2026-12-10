@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-replication-clean-s104",
+ "test_accuracy": {
+  "none@0.0": 0.7052000164985657,
+  "combined@0.1": 0.6824666659037272,
+  "combined@0.2": 0.5947333375612894
+ }
+}

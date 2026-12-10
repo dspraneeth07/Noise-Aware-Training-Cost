@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-replication-comb_0.2-s100",
+ "test_accuracy": {
+  "none@0.0": 0.9842000007629395,
+  "combined@0.1": 0.9838199973106384,
+  "combined@0.2": 0.9811999917030334
+ }
+}

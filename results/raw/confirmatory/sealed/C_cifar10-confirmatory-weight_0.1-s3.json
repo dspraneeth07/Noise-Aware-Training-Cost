@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-weight_0.1-s3",
+ "test_accuracy": {
+  "none@0.0": 0.7038000226020813,
+  "combined@0.1": 0.687333325544993,
+  "combined@0.2": 0.6257333358128866
+ }
+}

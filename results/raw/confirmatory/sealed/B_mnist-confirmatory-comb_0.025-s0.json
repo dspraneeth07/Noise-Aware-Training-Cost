@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-comb_0.025-s0",
+ "test_accuracy": {
+  "none@0.0": 0.9836999773979187,
+  "combined@0.1": 0.9826200008392334,
+  "combined@0.2": 0.9788199901580811
+ }
+}

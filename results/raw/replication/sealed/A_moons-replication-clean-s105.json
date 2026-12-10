@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-replication-clean-s105",
+ "test_accuracy": {
+  "none@0.0": 0.9115999937057495,
+  "combined@0.1": 0.9058399975299836,
+  "combined@0.2": 0.88785999417305
+ }
+}

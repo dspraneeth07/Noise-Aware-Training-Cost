@@ -1,0 +1,43 @@
+{
+ "A_moons": {
+  "H7": "SUPPORTED",
+  "S1": "REFUTED",
+  "S2": "SUPPORTED",
+  "S3": "REFUTED",
+  "S4": "SUPPORTED",
+  "S7": "SUPPORTED",
+  "S6": "SUPPORTED",
+  "S5": "MEASUREMENT-LIMITED"
+ },
+ "A_mixture": {
+  "H7": "SUPPORTED",
+  "S1": "SUPPORTED",
+  "S2": "SUPPORTED",
+  "S3": "REFUTED",
+  "S4": "SUPPORTED",
+  "S7": "SUPPORTED",
+  "S6": "SUPPORTED",
+  "S5": "MEASUREMENT-LIMITED"
+ },
+ "B_mnist": {
+  "H7": "SUPPORTED",
+  "S1": "REFUTED",
+  "S2": "SUPPORTED",
+  "S3": "REFUTED",
+  "S4": "REFUTED",
+  "S7": "SUPPORTED",
+  "S6": "SUPPORTED",
+  "S5": "MEASUREMENT-LIMITED"
+ },
+ "C_cifar10": {
+  "H7": "REFUTED",
+  "S1": "SUPPORTED",
+  "S2": "INCONCLUSIVE",
+  "S3": "REFUTED",
+  "S4": "SUPPORTED",
+  "S7": "SUPPORTED",
+  "S6": "REFUTED",
+  "S5": "MEASUREMENT-LIMITED"
+ }
+}
+verdict (H7 on the primary cell): REFUTED

@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-replication-comb_0.1-s100",
+ "test_accuracy": {
+  "none@0.0": 0.9120500087738037,
+  "combined@0.1": 0.9064049899578095,
+  "combined@0.2": 0.8900800049304962
+ }
+}

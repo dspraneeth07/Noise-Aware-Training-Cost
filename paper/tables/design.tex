@@ -1,0 +1,18 @@
+\begin{table*}[!t]
+\centering
+\caption{The four cells. Every arm of a cell uses the same network, data, optimiser, schedule, initial weights and minibatches. Draws: noise draws per evaluation setting.}
+\label{tab:design}
+\footnotesize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lllrrrrrr@{}}
+\toprule
+Cell & Network & Parameters & Train & Validation & Steps & Batch & Draws & Bayes acc.\ (\%) \\
+\midrule
+Level A, two-moons & MLP 64-64 & 4,482 & 2,000 & 4,000 & 2000 & 64 & 10 & 91.1 \\
+Level A, mixture & MLP 128-128 & 20,490 & 5,000 & 4,000 & 3000 & 128 & 10 & 87.4 \\
+Level B, MNIST & MLP 256-256 & 269,322 & 50,000 & 10,000 & 3000 & 128 & 5 & n/a \\
+Level C, CIFAR-10 & CNN 16/32/64 & 136,874 & 45,000 & 5,000 & 4000 & 128 & 3 & n/a \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

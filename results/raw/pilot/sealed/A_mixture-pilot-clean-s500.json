@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-pilot-clean-s500",
+ "test_accuracy": {
+  "none@0.0": 0.8358500003814697,
+  "combined@0.1": 0.8262600004673004,
+  "combined@0.2": 0.8008300006389618
+ }
+}

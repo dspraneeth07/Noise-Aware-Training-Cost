@@ -1,0 +1,62 @@
+\begin{table*}[!t]
+\centering
+\caption{Precision allocations (budget one point on V1): mean per-layer noise level over seeds, MODELLED saving (default proxy, MAC-weighted), accuracy loss on V2 with fresh noise, and the share of seeds within budget on V2.}
+\label{tab:allocation}
+\footnotesize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lllllrr@{}}
+\toprule
+Cell & Trained & Plan & $\bar\sigma_l$ per layer & Saving & V2 loss & \% ok \\
+\midrule
+Level A, two-moons & noise-free & global & 0.10, 0.10, 0.10 & 0.104 & 0.48 & 100 \\
+ &  & sensitivity & 0.04, 0.20, 0.24 & 0.159 & 0.44 & 100 \\
+ &  & aptc & 0.05, 0.34, 0.17 & 0.213 & 0.77 & 90 \\
+ & combined 0.05 & global & 0.10, 0.10, 0.10 & 0.104 & 0.38 & 100 \\
+ &  & sensitivity & 0.04, 0.20, 0.26 & 0.161 & 0.30 & 100 \\
+ &  & aptc & 0.03, 0.40, 0.17 & 0.229 & 0.77 & 90 \\
+ & combined 0.1 & global & 0.11, 0.11, 0.11 & 0.111 & 0.55 & 90 \\
+ &  & sensitivity & 0.05, 0.30, 0.31 & 0.199 & 0.62 & 80 \\
+ &  & aptc & 0.05, 0.50, 0.10 & 0.257 & 1.04 & 50 \\
+ & combined 0.2 & global & 0.15, 0.15, 0.15 & 0.137 & 0.91 & 70 \\
+ &  & sensitivity & 0.08, 0.42, 0.50 & 0.241 & 0.94 & 70 \\
+ &  & aptc & 0.10, 0.50, 0.45 & 0.263 & 1.17 & 30 \\
+Level A, mixture & noise-free & global & 0.10, 0.10, 0.10 & 0.104 & 0.60 & 100 \\
+ &  & sensitivity & 0.07, 0.10, 0.10 & 0.102 & 0.50 & 90 \\
+ &  & aptc & 0.07, 0.19, 0.04 & 0.141 & 0.84 & 50 \\
+ & combined 0.05 & global & 0.10, 0.10, 0.10 & 0.100 & 0.47 & 100 \\
+ &  & sensitivity & 0.07, 0.11, 0.13 & 0.105 & 0.63 & 60 \\
+ &  & aptc & 0.07, 0.20, 0.06 & 0.145 & 0.80 & 60 \\
+ & combined 0.1 & global & 0.10, 0.10, 0.10 & 0.100 & 0.54 & 90 \\
+ &  & sensitivity & 0.07, 0.14, 0.13 & 0.122 & 0.79 & 50 \\
+ &  & aptc & 0.06, 0.23, 0.04 & 0.155 & 1.11 & 20 \\
+ & combined 0.2 & global & 0.13, 0.13, 0.13 & 0.127 & 0.92 & 50 \\
+ &  & sensitivity & 0.09, 0.18, 0.19 & 0.145 & 0.96 & 60 \\
+ &  & aptc & 0.09, 0.30, 0.03 & 0.183 & 1.14 & 20 \\
+Level B, MNIST & noise-free & global & 0.25, 0.25, 0.25 & 0.186 & 0.59 & 90 \\
+ &  & sensitivity & 0.27, 0.28, 0.30 & 0.196 & 0.79 & 80 \\
+ &  & aptc & 0.34, 0.27, 0.20 & 0.213 & 0.87 & 70 \\
+ & combined 0.05 & global & 0.26, 0.26, 0.26 & 0.191 & 0.66 & 90 \\
+ &  & sensitivity & 0.29, 0.29, 0.30 & 0.204 & 0.86 & 90 \\
+ &  & aptc & 0.32, 0.27, 0.23 & 0.208 & 0.81 & 90 \\
+ & combined 0.1 & global & 0.26, 0.26, 0.26 & 0.191 & 0.58 & 100 \\
+ &  & sensitivity & 0.27, 0.27, 0.30 & 0.195 & 0.74 & 100 \\
+ &  & aptc & 0.34, 0.26, 0.22 & 0.212 & 0.80 & 80 \\
+ & combined 0.2 & global & 0.30, 0.30, 0.30 & 0.208 & 0.65 & 100 \\
+ &  & sensitivity & 0.29, 0.30, 0.34 & 0.205 & 0.72 & 80 \\
+ &  & aptc & 0.42, 0.30, 0.07 & 0.231 & 1.00 & 40 \\
+Level C, CIFAR-10 & noise-free & global & 0.04, 0.04, 0.04, 0.04 & 0.053 & 0.52 & 90 \\
+ &  & sensitivity & 0.02, 0.04, 0.08, 0.03 & 0.046 & 0.61 & 70 \\
+ &  & aptc & 0.04, 0.13, 0.03, 0.01 & 0.098 & 1.30 & 40 \\
+ & combined 0.05 & global & 0.05, 0.05, 0.05, 0.05 & 0.058 & 0.65 & 80 \\
+ &  & sensitivity & 0.03, 0.05, 0.11, 0.06 & 0.060 & 0.99 & 60 \\
+ &  & aptc & 0.06, 0.13, 0.06, 0.01 & 0.105 & 1.30 & 40 \\
+ & combined 0.1 & global & 0.06, 0.06, 0.06, 0.06 & 0.069 & 0.58 & 80 \\
+ &  & sensitivity & 0.06, 0.09, 0.13, 0.08 & 0.090 & 1.47 & 40 \\
+ &  & aptc & 0.07, 0.16, 0.04, 0.01 & 0.121 & 1.55 & 10 \\
+ & combined 0.2 & global & 0.09, 0.09, 0.09, 0.09 & 0.090 & 0.82 & 60 \\
+ &  & sensitivity & 0.12, 0.12, 0.13, 0.10 & 0.109 & 1.40 & 40 \\
+ &  & aptc & 0.11, 0.23, 0.04, 0.02 & 0.150 & 1.40 & 30 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

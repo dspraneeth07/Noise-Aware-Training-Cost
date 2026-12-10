@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture_easy-separation-clean-s9",
+ "test_accuracy": {
+  "none@0.0": 0.9573500156402588,
+  "combined@0.1": 0.9534099996089935,
+  "combined@0.2": 0.9392750084400177
+ }
+}

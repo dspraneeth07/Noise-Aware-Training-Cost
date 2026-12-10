@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-clean-s4",
+ "test_accuracy": {
+  "none@0.0": 0.9121500253677368,
+  "combined@0.1": 0.9055349946022033,
+  "combined@0.2": 0.8871349990367889
+ }
+}

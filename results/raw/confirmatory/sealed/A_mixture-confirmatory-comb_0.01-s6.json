@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-confirmatory-comb_0.01-s6",
+ "test_accuracy": {
+  "none@0.0": 0.8355000019073486,
+  "combined@0.1": 0.825349998474121,
+  "combined@0.2": 0.7972499966621399
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-wd_x5-s5",
+ "test_accuracy": {
+  "none@0.0": 0.9111999869346619,
+  "combined@0.1": 0.9054699957370758,
+  "combined@0.2": 0.8857249975204468
+ }
+}

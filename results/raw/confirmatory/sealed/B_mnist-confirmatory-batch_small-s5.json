@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-batch_small-s5",
+ "test_accuracy": {
+  "none@0.0": 0.9783999919891357,
+  "combined@0.1": 0.9774800062179565,
+  "combined@0.2": 0.9743000030517578
+ }
+}

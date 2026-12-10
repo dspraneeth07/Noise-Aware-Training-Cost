@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-weight_0.2-s0",
+ "test_accuracy": {
+  "none@0.0": 0.9840999841690063,
+  "combined@0.1": 0.9829799771308899,
+  "combined@0.2": 0.97985999584198
+ }
+}

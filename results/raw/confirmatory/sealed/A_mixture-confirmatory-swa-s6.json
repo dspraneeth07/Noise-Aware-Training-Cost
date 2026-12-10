@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-confirmatory-swa-s6",
+ "test_accuracy": {
+  "none@0.0": 0.8350499868392944,
+  "combined@0.1": 0.8254549980163575,
+  "combined@0.2": 0.7965050041675568
+ }
+}

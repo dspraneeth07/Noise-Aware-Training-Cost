@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-clean-s5",
+ "test_accuracy": {
+  "none@0.0": 0.703499972820282,
+  "combined@0.1": 0.6800666650136312,
+  "combined@0.2": 0.5949000120162964
+ }
+}

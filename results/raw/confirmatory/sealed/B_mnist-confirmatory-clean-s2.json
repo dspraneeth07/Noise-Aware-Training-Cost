@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-clean-s2",
+ "test_accuracy": {
+  "none@0.0": 0.9828000068664551,
+  "combined@0.1": 0.9816800117492676,
+  "combined@0.2": 0.9785599946975708
+ }
+}

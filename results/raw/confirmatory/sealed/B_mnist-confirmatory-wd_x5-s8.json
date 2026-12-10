@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-wd_x5-s8",
+ "test_accuracy": {
+  "none@0.0": 0.9811000227928162,
+  "combined@0.1": 0.9803000092506409,
+  "combined@0.2": 0.9777000069618225
+ }
+}

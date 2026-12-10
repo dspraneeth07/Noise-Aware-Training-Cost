@@ -1,0 +1,78 @@
+id: GAI-007
+title: "Noise as a Computational Resource? A Preregistered Test of Noise-Aware Training, Its Measured Cost and a Declared Energy Proxy"
+authors: Dhadi Sai Praneeth Reddy
+repository: https://github.com/dspraneeth07/noise-aware-training-cost
+preregistration:
+  sha256: 60753fd34a9aa73c7c094affa2c191b10692077fb3365e0ad7035300e3f10e17
+  frozen_at: '2026-12-10'
+  files: [PREREGISTRATION.md, config.yaml]
+# the original experiment record follows
+record:
+  experiment_id: GAI-007
+  id: GAI-007
+  codename: NoiseCoin
+  slug: GAI-007
+  construct: Noise-Accuracy Surface and Modelled Crossover
+  expression: 'A(σ_train, σ_eval); modelled E(σ) = E0[1 − κ ln(1 + σ/σ0)] (proxy, not measured)'
+  class: Rule
+  priority: P2
+  status: COMPLETE
+  question: Can a network trained under multiplicative operand noise keep its accuracy under noisy computation, and does tolerating that noise buy resources once its cost is counted?
+  claim_type: preregistered_empirical_evaluation
+  novelty_status: documented_comparison
+  preregistration:
+    sha256: 60753fd34a9aa73c7c094affa2c191b10692077fb3365e0ad7035300e3f10e17
+    frozen_at: '2026-12-10'
+  energy:
+    default_source_tag: measured_windows_emi_rapl_pkg
+    fallback_source_tag: proxy_model
+    requires_measured: false
+  release:
+    tag: null
+    doi: null
+  colab: https://github.com/dspraneeth07/noise-aware-training-cost
+  license:
+    code: Apache-2.0
+    documents: CC-BY-4.0
+  program:
+    name: the research programme
+    title: Thermodynamic Accounting of General Intelligence
+    repository: dspraneeth07/the research programme
+  title: 'NoiseCoin: noise as a computational resource'
+  sessions:
+  - session: pilot
+    date: '2026-12-10'
+    status: PILOT
+    use: 'seed 500: mixture separation, evaluation grid extent, timing; never pooled'
+  - session: confirmatory
+    date: '2026-12-10'
+    status: COMPLETE
+    verdict: refuted
+    hypothesis_verdicts:
+      H7_C: REFUTED
+      H7: {A_moons: SUPPORTED, A_mixture: SUPPORTED, B: SUPPORTED, C: REFUTED}
+      S1: {A_moons: REFUTED, A_mixture: SUPPORTED, B: REFUTED, C: SUPPORTED}
+      S2: {A_moons: SUPPORTED, A_mixture: SUPPORTED, B: SUPPORTED, C: INCONCLUSIVE}
+      S3: {A_moons: REFUTED, A_mixture: REFUTED, B: REFUTED, C: REFUTED}
+      S4: {A_moons: SUPPORTED, A_mixture: SUPPORTED, B: REFUTED, C: SUPPORTED}
+      S5: {A_moons: MEASUREMENT-LIMITED, A_mixture: MEASUREMENT-LIMITED, B: MEASUREMENT-LIMITED, C: MEASUREMENT-LIMITED}
+      S6: {A_moons: SUPPORTED, A_mixture: SUPPORTED, B: SUPPORTED, C: REFUTED}
+      S7: {A_moons: SUPPORTED, A_mixture: SUPPORTED, B: SUPPORTED, C: SUPPORTED}
+    runs: 880 (seeds 0 to 9, 22 arms, 4 cells), none failed; restarted once with 8 workers after an out-of-memory pool crash before any run finished (results/DEVIATIONS.md)
+  - session: replication
+    date: '2026-12-10'
+    status: COMPLETE
+    use: H7, S1 and S2 on fresh seeds 100 to 109 (arms clean, comb_0.1, comb_0.2); same outcomes except S2 on C, inconclusive to supported with the same sign
+    runs: 120, none failed
+  - session: separation
+    date: '2026-12-10'
+    status: COMPLETE
+    use: exploratory; Gaussian mixture at radii 2.0 and 4.0, never enters a decision
+    runs: 60, none failed
+  - session: energy
+    date: '2026-12-10'
+    status: COMPLETE
+    use: RAPL CPU package energy on cells B and C, seeds 0 to 4; first attempt failed the sensor check with no block measured (see results/DEVIATIONS.md), second attempt valid with 5 of 5 blocks; S5 supported on B and C
+    source_tag: measured_windows_emi_rapl_pkg
+    label: DIRECT_CPU_ENERGY
+  primary_session: results/raw/confirmatory

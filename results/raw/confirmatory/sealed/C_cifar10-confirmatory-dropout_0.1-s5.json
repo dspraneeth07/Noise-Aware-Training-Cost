@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-dropout_0.1-s5",
+ "test_accuracy": {
+  "none@0.0": 0.7348999977111816,
+  "combined@0.1": 0.7057999968528748,
+  "combined@0.2": 0.6073333223660787
+ }
+}

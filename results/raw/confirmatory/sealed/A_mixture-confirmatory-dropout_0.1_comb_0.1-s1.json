@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-confirmatory-dropout_0.1_comb_0.1-s1",
+ "test_accuracy": {
+  "none@0.0": 0.8511999845504761,
+  "combined@0.1": 0.8460250079631806,
+  "combined@0.2": 0.8291199982166291
+ }
+}

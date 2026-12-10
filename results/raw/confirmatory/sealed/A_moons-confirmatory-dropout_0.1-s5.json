@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-dropout_0.1-s5",
+ "test_accuracy": {
+  "none@0.0": 0.9116500020027161,
+  "combined@0.1": 0.9067550003528595,
+  "combined@0.2": 0.8916149914264679
+ }
+}

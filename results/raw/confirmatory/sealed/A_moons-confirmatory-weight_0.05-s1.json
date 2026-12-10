@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-weight_0.05-s1",
+ "test_accuracy": {
+  "none@0.0": 0.9121000170707703,
+  "combined@0.1": 0.9063399910926819,
+  "combined@0.2": 0.8888650000095367
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-pilot-clean-s500",
+ "test_accuracy": {
+  "none@0.0": 0.9118499755859375,
+  "combined@0.1": 0.9052150070667266,
+  "combined@0.2": 0.8850400030612946
+ }
+}

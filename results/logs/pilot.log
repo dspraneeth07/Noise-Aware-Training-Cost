@@ -1,0 +1,10 @@
+pilot: 12 runs, 12 to do, 10 workers
+  [1/12] A_moons-pilot-clean-s500 clean acc=nan elapsed=40s
+  [2/12] A_mixture-pilot-clean-s500 clean acc=nan elapsed=45s
+  [3/12] A_mixture-pilot-comb_0.2-s500 clean acc=nan elapsed=47s
+  [4/12] A_mixture-pilot-comb_0.1-s500 clean acc=nan elapsed=48s
+  [5/12] A_moons-pilot-comb_0.1-s500 clean acc=nan elapsed=54s
+  [6/12] A_moons-pilot-comb_0.2-s500 clean acc=nan elapsed=62s
+  [7/12] B_mnist-pilot-clean-s500 clean acc=nan elapsed=130s
+  [8/12] B_mnist-pilot-comb_0.2-s500 clean acc=nan elapsed=138s
+  [9/12] B_mnist-pilot-comb_0.1-s500 clean acc=nan elapsed=146s

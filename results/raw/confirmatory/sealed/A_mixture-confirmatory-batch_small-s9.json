@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-confirmatory-batch_small-s9",
+ "test_accuracy": {
+  "none@0.0": 0.8450999855995178,
+  "combined@0.1": 0.8397849977016449,
+  "combined@0.2": 0.8197899997234345
+ }
+}

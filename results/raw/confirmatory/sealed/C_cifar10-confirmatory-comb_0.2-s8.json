@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-comb_0.2-s8",
+ "test_accuracy": {
+  "none@0.0": 0.6832000017166138,
+  "combined@0.1": 0.6777999997138977,
+  "combined@0.2": 0.6537666718165079
+ }
+}

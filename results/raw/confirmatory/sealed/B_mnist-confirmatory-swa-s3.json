@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-confirmatory-swa-s3",
+ "test_accuracy": {
+  "none@0.0": 0.9825999736785889,
+  "combined@0.1": 0.9820600032806397,
+  "combined@0.2": 0.9794800043106079
+ }
+}

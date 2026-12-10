@@ -1,0 +1,4 @@
+pilot: 12 runs, 3 to do, 10 workers
+  [1/3] C_cifar10-pilot-clean-s500 clean acc=0.7094 elapsed=571s
+  [2/3] C_cifar10-pilot-comb_0.2-s500 clean acc=0.6920 elapsed=620s
+  [3/3] C_cifar10-pilot-comb_0.1-s500 clean acc=0.7140 elapsed=628s

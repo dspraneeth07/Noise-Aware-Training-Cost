@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-pilot-clean-s500",
+ "test_accuracy": {
+  "none@0.0": 0.707099974155426,
+  "combined@0.1": 0.6826333403587341,
+  "combined@0.2": 0.595033327738444
+ }
+}

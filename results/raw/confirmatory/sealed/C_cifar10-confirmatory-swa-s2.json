@@ -1,0 +1,8 @@
+{
+ "run_id": "C_cifar10-confirmatory-swa-s2",
+ "test_accuracy": {
+  "none@0.0": 0.698199987411499,
+  "combined@0.1": 0.6741333405176798,
+  "combined@0.2": 0.5820333162943522
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "run_id": "B_mnist-pilot-comb_0.2-s500",
+ "test_accuracy": {
+  "none@0.0": 0.984000027179718,
+  "combined@0.1": 0.9832600116729736,
+  "combined@0.2": 0.9812999963760376
+ }
+}

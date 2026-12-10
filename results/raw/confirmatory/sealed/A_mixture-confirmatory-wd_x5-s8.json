@@ -1,0 +1,8 @@
+{
+ "run_id": "A_mixture-confirmatory-wd_x5-s8",
+ "test_accuracy": {
+  "none@0.0": 0.8520500063896179,
+  "combined@0.1": 0.8463900029659271,
+  "combined@0.2": 0.825834995508194
+ }
+}

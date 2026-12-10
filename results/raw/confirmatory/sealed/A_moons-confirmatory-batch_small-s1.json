@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-batch_small-s1",
+ "test_accuracy": {
+  "none@0.0": 0.9115999937057495,
+  "combined@0.1": 0.9061800062656402,
+  "combined@0.2": 0.8884199976921081
+ }
+}

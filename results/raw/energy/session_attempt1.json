@@ -1,0 +1,42 @@
+{
+ "quiet": {
+  "waited_seconds": 17600.984040498734,
+  "load_percent_at_start": 10.9
+ },
+ "label": "ENERGY_NOT_AVAILABLE",
+ "source_tag": "NOT_MEASURED",
+ "instrument": {
+  "source_tag": "measured_windows_emi_rapl_pkg",
+  "sensor": {
+   "name": "windows_emi_rapl_package0_pkg",
+   "source_tag": "measured_windows_emi_rapl_pkg",
+   "boundary": "CPU package RAPL domain; excludes DRAM, storage, network, discrete GPU, display and the power supply",
+   "units": "picowatt-hours",
+   "resolution_j": 3.6e-09,
+   "rollover": "64-bit accumulator; a backwards step raises TelemetryError",
+   "access": "readable without elevation on the tested machine",
+   "limitations": "RAPL is a model-assisted on-chip estimate. The OS refreshes the value on an irregular period. No external calibration here."
+  },
+  "valid": false,
+  "reasons": [
+   "load raised power by only 9.67 W; the sensor does not resolve work"
+  ],
+  "read_cost_s": 4.313699948321096e-05,
+  "update_period_median_s": 0.008126450004056096,
+  "update_period_max_s": 0.008994500152766705,
+  "idle_w": 31.264184315796953,
+  "idle_sd_w": 5.443963735839631,
+  "load_w": 40.931098814698075,
+  "load_response_w": 9.666914498901122,
+  "sampler_overhead_w": 5.208620113358606,
+  "timer_resolution_s": 9.988434612751007e-08,
+  "foreign_cores_during_validation": 2.0913367700198155
+ },
+ "boundary": "CPU package RAPL domain; excludes DRAM, storage, network, discrete GPU, display and the power supply",
+ "blocks": [],
+ "valid": false,
+ "reasons": [
+  "no valid physical sensor",
+  "load raised power by only 9.67 W; the sensor does not resolve work"
+ ]
+}

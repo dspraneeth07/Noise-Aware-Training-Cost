@@ -1,0 +1,8 @@
+{
+ "run_id": "A_moons-confirmatory-act_0.05-s7",
+ "test_accuracy": {
+  "none@0.0": 0.9121999740600586,
+  "combined@0.1": 0.9065300047397613,
+  "combined@0.2": 0.8885050058364868
+ }
+}
