@@ -1,7 +1,0 @@
-All pilot runs used seed 500, which is not a confirmatory, replication or energy seed, and were never pooled with later runs. The pilot trained the noise-free arm and combined noise at 0.1 and 0.2 on every cell.
-\begin{enumerate}
-\item \emph{Mixture separation.} With class means drawn at radius 6 the mixture's Bayes accuracy was 0.999, so every network would be near perfect and noise effects invisible. Bayes accuracies at radii 2.0, 2.5, 3.0, 3.5 and 4.0 were 0.65, 0.78, 0.87, 0.93 and 0.97; radius 3.0 was chosen, and radii 2.0 and 4.0 became the exploratory separation stage.
-\item \emph{Evaluation grid.} On MNIST the noise-free network lost under one point at an evaluation noise of 0.3, so a crossover would have been cut off at the top of the grid. The grid was extended to 0.4 and 0.5; 0.5 is also the top of the priced range.
-\item \emph{Settings kept.} A learning rate of 0.05 with momentum 0.9 trained every cell without divergence, so no training setting was changed.
-\item \emph{Timing.} The Windows process clock advances in 15.6 ms ticks, longer than a Level A validation pass, so wall time per pass is recorded beside CPU time and the inference-overhead comparison uses wall time within one worker.
-\end{enumerate}
