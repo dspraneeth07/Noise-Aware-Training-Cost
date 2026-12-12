@@ -35,9 +35,9 @@ record:
     code: Apache-2.0
     documents: CC-BY-4.0
   program:
-    name: the research programme
-    title: Thermodynamic Accounting of General Intelligence
-    repository: dspraneeth07/the research programme
+    name: E2AGI
+    title: Energy-Efficient Artificial General Intelligence
+    repository: dspraneeth07/Noise-Aware-Training-Cost
   title: 'NoiseCoin: noise as a computational resource'
   sessions:
   - session: pilot
