@@ -1,0 +1,22 @@
+{
+ "check_config_diff.py": "0d5e06fe9abf13179fb6ddb8481e38aadc731006cee1e628ea0c4c30e39f36f2",
+ "config.replication.yaml": "cb081b6cec6e6abf869c5817aa61624492aefb108b1aa6c389acc0fd732a5411",
+ "dry_run.py": "53b80a551ee8d08c8d95f231d6e3620dee61595e0fb26f5255e0c7f081b57a59",
+ "energy_attempts.py": "0839fd126ae9a8ea7f9e1b64c2a2ff2c9a8d6e950c7b33771037d17bc70a48a2",
+ "gate.py": "d1811a1d23de139bba366b1453d29b13a18e11b63df8e5622dfa7b59f1e94f5a",
+ "leakage_checks.py": "e5a16c85069744fbcd69e20b1e060991a85be9e953ad8340e35d185325aa9e56",
+ "map_verdicts.py": "da54014c9427221eaafdbf6c462cedf05388db485ce3c628240d9a0398202eb0",
+ "repl_common.py": "2ff5c151d20337197df2f6887ca82417bcc7882d53f8254849598f797411b33f",
+ "replication_report.py": "18a950322d90a264196d434b86e42f9173d79401003fb35d6bde13c9f0cf9c7c",
+ "requirements-replication.txt": "fe9754ce4253dee88e03851a35b29e688bd572548e4c3ffde373cfec0c4eb27e",
+ "run_replication.py": "87115377cb2cda2dc0ee69c8ae44c29a1d1fca564f2e41f3be6d61d70efdee5d",
+ "simulate_records.py": "c2b12b3bc0fa408f72323d0cf3361dfcb723f8a2ad8911bf18cf56e09ddd1c05",
+ "tests/conftest.py": "abe8422b3f7bbf2fe1df216429083d91547bd02cba19db5bd7edf517869ec620",
+ "tests/test_config_diff.py": "8c82a9837e8fc443a45b57ecf482a3aad41ecd052b38ffd50c256e7dbe9fae27",
+ "tests/test_energy_attempts.py": "a3d6a8fd54568af995383c9c9b55d5bd779ffa36e1d5b723c2f2efbe6af57ed3",
+ "tests/test_gate_and_hashing.py": "0490e4d92a1a402137ded23960b4033592be438b857b29e355165adf3b4785c3",
+ "tests/test_original_data.py": "b33d688b7e07ae916eac168afb5c5961174c812088c04cd7b3dc479a9330b0d2",
+ "tests/test_rules.py": "2d2af9c70b1187cc16148bebdaf94f585688e90a60f1b69413f380d6ff7d5f3a",
+ "tests/test_simulator.py": "bab6eb72a7709583ba51d15a790530bc0c41af3bc57dd72b7b0cd1e2f93f8197",
+ "tests/test_statistics.py": "c8fce718384b69f1ccfe66de97713f2457f5bc652ced029b74591aad1cdfeb81"
+}

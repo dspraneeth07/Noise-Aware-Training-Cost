@@ -1,7 +1,7 @@
 id: GAI-007
 title: "Noise as a Computational Resource? A Preregistered Test of Noise-Aware Training, Its Measured Cost and a Declared Energy Proxy"
 authors: Dhadi Sai Praneeth Reddy
-repository: https://github.com/dspraneeth07/noise-aware-training-cost
+repository: https://github.com/dspraneeth07/Noise-Aware-Training-Cost
 preregistration:
   sha256: 60753fd34a9aa73c7c094affa2c191b10692077fb3365e0ad7035300e3f10e17
   frozen_at: '2026-12-10'
@@ -30,7 +30,7 @@ record:
   release:
     tag: null
     doi: null
-  colab: https://github.com/dspraneeth07/noise-aware-training-cost
+  colab: https://github.com/dspraneeth07/Noise-Aware-Training-Cost
   license:
     code: Apache-2.0
     documents: CC-BY-4.0

@@ -1,0 +1,3245 @@
+{
+ "date": "2026-12-12",
+ "gate_at_dry_run": true,
+ "replication_config_sha256": "cb081b6cec6e6abf869c5817aa61624492aefb108b1aa6c389acc0fd732a5411",
+ "original_code_digests_match": true,
+ "scenarios": 11,
+ "passed": 11,
+ "all_pass": true,
+ "labels_checked": 352,
+ "results": [
+  {
+   "scenario": "original_like",
+   "purpose": "the original pattern: H7 refuted on C, energy overhead on B and C",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.3144264936262309,
+      1.9080724428602143
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.4985094144039124,
+      -0.5335381283525534
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.5217989690260731,
+      0.4621695802826006
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": 111.0,
+     "ci": [
+      104.08602862490935,
+      119.11229980448601
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "D7 (pp)",
+     "planted": -1.95,
+     "ci": [
+      -2.3377701098285013,
+      -1.551959898111846
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": 25.0,
+     "ci": [
+      18.320840286769982,
+      29.265379950114912
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": true
+  },
+  {
+   "scenario": "no_loss",
+   "purpose": "D7 = 0 on C (H7 holds, equivalence); zero energy change",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.4514844824961688,
+      -0.46532402943928536
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.3010844080976958,
+      1.8824415982896094
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": -1.95,
+     "ci": [
+      -2.463600017972622,
+      -1.501040606416797
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": 0.0,
+     "ci": [
+      -2.9531720235369545,
+      2.9421937713970556
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.3659733672500323,
+      0.3979919363457455
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": 0.0,
+     "ci": [
+      -2.114583497894788,
+      3.6358954487681823
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "gain",
+   "purpose": "D7 = +1.6 pp on C (supported); noisy steps cheaper (S5 refuted)",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.46499510340526123,
+      0.5127978438311908
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": -1.95,
+     "ci": [
+      -2.4180458788223844,
+      -1.4660785407008097
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.4368099305823856,
+      -0.4623915001903675
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": -20.0,
+     "ci": [
+      -23.920962207124827,
+      -14.445903906582318
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.369833148581224,
+      1.8330050413801502
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": -20.0,
+     "ci": [
+      -23.820515217040633,
+      -14.412708632059326
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "boundary_loss",
+   "purpose": "D7 = -1.0 pp on C (inconclusive); energy session invalid (3 of 5 blocks valid)",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.5006384989611046,
+      0.47570758972334354
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.4868395179647168,
+      0.47334500116513406
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.475795377923881,
+      0.5115542223953287
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.363324437619336,
+      -0.5962070181340445
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "missing_seed",
+   "purpose": "comb_0.1 seed 205 on C failed: every C hypothesis needing it is not identifiable",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.2766816346437746,
+      1.8614617290218816
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.4947002936335272,
+      -0.5202450767511612
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.5158123018036866,
+      0.4510218078944205
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": 111.0,
+     "ci": [
+      102.97761321137675,
+      118.68207419857742
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": 25.0,
+     "ci": [
+      20.191985443101625,
+      30.83820106011422
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "leakage_init",
+   "purpose": "initial weights differ across arms on C: C hypotheses using its runs are invalid",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.3381493989978057,
+      1.9146712915517334
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.47079074718006,
+      -0.4962228394585484
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.3768401550010029,
+      0.5543649254289672
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": 111.0,
+     "ci": [
+      104.19298725857055,
+      119.18974646072878
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": 25.0,
+     "ci": [
+      19.703617723368712,
+      30.571951949657656
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {
+     "C_cifar10": [
+      "init checksums differ across arms: stage confirmatory, seed 203"
+     ]
+    },
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "md5_failure",
+   "purpose": "a dataset MD5 failure on B: B hypotheses using its runs are invalid",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.3057290091531144,
+      1.9035765389913326
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.453960602940709,
+      -0.4853775885559042
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": 111.0,
+     "ci": [
+      102.40567466171912,
+      117.82247512372919
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "D7 (pp)",
+     "planted": -1.95,
+     "ci": [
+      -2.3315879835929407,
+      -1.5655363232154278
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": 25.0,
+     "ci": [
+      20.60588809689554,
+      31.379766678365552
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "gate_failure",
+   "purpose": "the confirmatory stage ran without a passing gate: every confirmatory test invalid",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": 111.0,
+     "ci": [
+      103.02396913847643,
+      118.55623911815015
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": 25.0,
+     "ci": [
+      19.287404979778906,
+      30.220027546147623
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "sealed_early",
+   "purpose": "the sealed test file predates the analysis: every test invalid",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "INVALID EXPERIMENT",
+     "obtained": "INVALID EXPERIMENT",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [],
+   "energy_attempts": null,
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": [
+     "sealed_test.json was written before analysis.json"
+    ]
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "energy_retry",
+   "purpose": "attempt 1 refused by the sensor check, attempt 2 valid and counted",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.2902745350027627,
+      1.8691401552692195
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.4096292996252546,
+      -0.4526068340472251
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.494836312772381,
+      0.47220946221225824
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "energy increase per training step (%)",
+     "planted": 111.0,
+     "ci": [
+      104.30419369860573,
+      118.95501491485119
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "D7 (pp)",
+     "planted": -1.95,
+     "ci": [
+      -2.310815336115407,
+      -1.5338711318741283
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "energy increase per training step (%)",
+     "planted": 25.0,
+     "ci": [
+      19.49859831994024,
+      30.562283532869557
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": {
+    "expected": {
+     "counting_attempt": 2,
+     "outcomes": [
+      "refused_by_gate",
+      "valid"
+     ]
+    },
+    "obtained": {
+     "counting_attempt": 2,
+     "outcomes": [
+      "refused_by_gate",
+      "valid"
+     ]
+    },
+    "result": "PASS"
+   },
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  },
+  {
+   "scenario": "energy_cap",
+   "purpose": "three refused attempts: no fourth attempt, S5 not identifiable",
+   "runs_simulated": 1060,
+   "result": "PASS",
+   "labels": [
+    {
+     "cell": "A_moons",
+     "hypothesis": "H7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S2",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S3",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_moons",
+     "hypothesis": "S7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "H7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S1",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S3",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S4",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "hypothesis": "S7",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "H7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S1",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S2",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S3",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S4",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S6",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "hypothesis": "S7",
+     "expected": "EQUIVALENT WITHIN BOUNDS",
+     "obtained": "EQUIVALENT WITHIN BOUNDS",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "H7",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S1",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S2",
+     "expected": "INCONCLUSIVE",
+     "obtained": "INCONCLUSIVE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S3",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S4",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S5",
+     "expected": "NOT IDENTIFIABLE",
+     "obtained": "NOT IDENTIFIABLE",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S6",
+     "expected": "REFUTED",
+     "obtained": "REFUTED",
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "hypothesis": "S7",
+     "expected": "SUPPORTED",
+     "obtained": "SUPPORTED",
+     "result": "PASS"
+    }
+   ],
+   "planted_inside_interval": [
+    {
+     "cell": "A_moons",
+     "quantity": "D7 (pp)",
+     "planted": 1.6,
+     "ci": [
+      1.295346948252139,
+      1.8860229182926
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "A_mixture",
+     "quantity": "D7 (pp)",
+     "planted": -1.0,
+     "ci": [
+      -1.496420827693775,
+      -0.5271457118104569
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "B_mnist",
+     "quantity": "D7 (pp)",
+     "planted": 0.0,
+     "ci": [
+      -0.5116141442990803,
+      0.4454668557424254
+     ],
+     "result": "PASS"
+    },
+    {
+     "cell": "C_cifar10",
+     "quantity": "D7 (pp)",
+     "planted": -1.95,
+     "ci": [
+      -2.314219289271053,
+      -1.5544680093717904
+     ],
+     "result": "PASS"
+    }
+   ],
+   "energy_attempts": {
+    "expected": {
+     "counting_attempt": null,
+     "outcomes": [
+      "refused_by_gate",
+      "refused_by_gate",
+      "refused_by_gate"
+     ]
+    },
+    "obtained": {
+     "counting_attempt": null,
+     "outcomes": [
+      "refused_by_gate",
+      "refused_by_gate",
+      "refused_by_gate"
+     ]
+    },
+    "result": "PASS"
+   },
+   "leakage": {
+    "cell_failures": {},
+    "global_failures": []
+   },
+   "package_consistency": {
+    "A_moons": [],
+    "A_mixture": [],
+    "B_mnist": [],
+    "C_cifar10": []
+   },
+   "report_ok": null
+  }
+ ]
+}

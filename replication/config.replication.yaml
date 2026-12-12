@@ -1,0 +1,157 @@
+# GAI-007 NoiseCoin replication configuration. Identical to ../config.yaml except the three seed lists marked
+# REPLICATION (decision D1 of the replication preregistration); check_config_diff.py enforces this.
+experiment: GAI-007
+mode: full
+device: cpu
+threads: 2
+workers: 10
+experiment_seed: 7007
+bootstrap: 10000
+seeds:
+  pilot: [500]
+  confirmatory: [200, 201, 202, 203, 204, 205, 206, 207, 208, 209]   # REPLICATION (original 0 to 9)
+  replication: [300, 301, 302, 303, 304, 305, 306, 307, 308, 309]    # REPLICATION (original 100 to 109)
+  smoke: [0]
+
+cells:
+  A_moons:
+    title: Level A, two-moons
+    data: {kind: moons, noise: 0.3, n_train: 2000, n_val: 4000, n_test: 20000, data_seed: 71}
+    model: {kind: mlp, hidden: 64}
+    train: {steps: 2000, batch: 64, lr: 0.05, momentum: 0.9, weight_decay: 0.0005, diag_every: 100, diag_draws: 8,
+            diag_sigma: 0.1, swa_start: 0.75, swa_every: 50}
+    eval: {draws: 10, aptc_draws: 5, chunk: 2000}
+  A_mixture:
+    title: Level A, Gaussian mixture
+    data: {kind: mixture, classes: 10, dim: 20, radius: 3.0, scale: 1.0, n_train: 5000, n_val: 4000, n_test: 20000,
+           data_seed: 72}
+    model: {kind: mlp, hidden: 128}
+    train: {steps: 3000, batch: 128, lr: 0.05, momentum: 0.9, weight_decay: 0.0005, diag_every: 100, diag_draws: 8,
+            diag_sigma: 0.1, swa_start: 0.75, swa_every: 50}
+    eval: {draws: 10, aptc_draws: 5, chunk: 2000}
+  B_mnist:
+    title: Level B, MNIST MLP
+    data: {kind: mnist, n_train: 50000, n_val: 10000, data_seed: 73}
+    model: {kind: mlp, hidden: 256}
+    train: {steps: 3000, batch: 128, lr: 0.05, momentum: 0.9, weight_decay: 0.0005, diag_every: 100, diag_draws: 8,
+            diag_sigma: 0.1, swa_start: 0.75, swa_every: 50}
+    eval: {draws: 5, aptc_draws: 3, chunk: 2500}
+  C_cifar10:
+    title: Level C, CIFAR-10 CNN
+    data: {kind: cifar10, n_train: 45000, n_val: 5000, data_seed: 74}
+    model: {kind: cnn, c1: 16, c2: 32, hidden: 64}
+    train: {steps: 4000, batch: 128, lr: 0.05, momentum: 0.9, weight_decay: 0.0005, diag_every: 100, diag_draws: 8,
+            diag_sigma: 0.1, swa_start: 0.75, swa_every: 50}
+    eval: {draws: 3, aptc_draws: 2, chunk: 1250}
+  A_mixture_hard:
+    title: Level A, Gaussian mixture, low separation (exploratory)
+    data: {kind: mixture, classes: 10, dim: 20, radius: 2.0, scale: 1.0, n_train: 5000, n_val: 4000, n_test: 20000,
+           data_seed: 72}
+    model: {kind: mlp, hidden: 128}
+    train: {steps: 3000, batch: 128, lr: 0.05, momentum: 0.9, weight_decay: 0.0005, diag_every: 100, diag_draws: 8,
+            diag_sigma: 0.1, swa_start: 0.75, swa_every: 50}
+    eval: {draws: 10, aptc_draws: 5, chunk: 2000}
+  A_mixture_easy:
+    title: Level A, Gaussian mixture, high separation (exploratory)
+    data: {kind: mixture, classes: 10, dim: 20, radius: 4.0, scale: 1.0, n_train: 5000, n_val: 4000, n_test: 20000,
+           data_seed: 72}
+    model: {kind: mlp, hidden: 128}
+    train: {steps: 3000, batch: 128, lr: 0.05, momentum: 0.9, weight_decay: 0.0005, diag_every: 100, diag_draws: 8,
+            diag_sigma: 0.1, swa_start: 0.75, swa_every: 50}
+    eval: {draws: 10, aptc_draws: 5, chunk: 2000}
+
+noise:
+  sigma_train: [0.0, 0.01, 0.025, 0.05, 0.075, 0.1, 0.15, 0.2]
+  sigma_eval: [0.0, 0.01, 0.025, 0.05, 0.075, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5]
+  bitflip_rates: [0.0001, 0.001, 0.01]
+  ptq_bits: [8, 6, 4, 3]
+
+# Training arms. Every arm uses the cell's optimiser, schedule, initial weights and minibatches; only the listed
+# fields differ. sigma is the relative standard deviation of the multiplicative operand noise.
+arms:
+  clean: {mode: none, sigma: 0.0}
+  comb_0.01: {mode: combined, sigma: 0.01}
+  comb_0.025: {mode: combined, sigma: 0.025}
+  comb_0.05: {mode: combined, sigma: 0.05}
+  comb_0.075: {mode: combined, sigma: 0.075}
+  comb_0.1: {mode: combined, sigma: 0.1}
+  comb_0.15: {mode: combined, sigma: 0.15}
+  comb_0.2: {mode: combined, sigma: 0.2}
+  weight_0.05: {mode: weight, sigma: 0.05}
+  weight_0.1: {mode: weight, sigma: 0.1}
+  weight_0.2: {mode: weight, sigma: 0.2}
+  act_0.05: {mode: activation, sigma: 0.05}
+  act_0.1: {mode: activation, sigma: 0.1}
+  act_0.2: {mode: activation, sigma: 0.2}
+  dropout_0.1: {mode: none, sigma: 0.0, dropout: 0.1}
+  dropout_0.3: {mode: none, sigma: 0.0, dropout: 0.3}
+  dropout_0.1_comb_0.1: {mode: combined, sigma: 0.1, dropout: 0.1}
+  wd_x5: {mode: none, sigma: 0.0, wd_mult: 5.0}
+  long_x1.5: {mode: none, sigma: 0.0, steps_mult: 1.5}
+  swa: {mode: none, sigma: 0.0, swa: true}
+  batch_small: {mode: none, sigma: 0.0, batch: 32}
+  qat_4bit: {mode: none, sigma: 0.0, quant_bits: 4}
+
+stages:
+  pilot: {seeds: pilot, cells: [A_moons, A_mixture, B_mnist, C_cifar10], arms: [clean, comb_0.1, comb_0.2]}
+  confirmatory:
+    seeds: confirmatory
+    cells: [A_moons, A_mixture, B_mnist, C_cifar10]
+    arms: [clean, comb_0.01, comb_0.025, comb_0.05, comb_0.075, comb_0.1, comb_0.15, comb_0.2, weight_0.05,
+           weight_0.1, weight_0.2, act_0.05, act_0.1, act_0.2, dropout_0.1, dropout_0.3, dropout_0.1_comb_0.1, wd_x5,
+           long_x1.5, swa, batch_small, qat_4bit]
+  replication: {seeds: replication, cells: [A_moons, A_mixture, B_mnist, C_cifar10], arms: [clean, comb_0.1, comb_0.2]}
+  separation: {seeds: confirmatory, cells: [A_mixture_hard, A_mixture_easy], arms: [clean, comb_0.1, comb_0.2], exploratory: true}
+
+test_settings:
+  - {mode: none, sigma: 0.0}
+  - {mode: combined, sigma: 0.1}
+  - {mode: combined, sigma: 0.2}
+
+aptc:
+  arms: [clean, comb_0.05, comb_0.1, comb_0.2]
+  stages: [confirmatory, pilot, smoke]
+  grid: [0.0, 0.025, 0.05, 0.1, 0.15, 0.2, 0.3, 0.5]
+  delta_pp: 1.0
+
+# MODELLED ENERGY PROXY: NOT PHYSICALLY MEASURED. E(sigma) = E0 [1 - kappa ln(1 + sigma / sigma0)].
+proxy:
+  default: {kappa: 0.15, sigma0: 0.1}
+  kappa_grid: [0.02, 0.05, 0.1, 0.15, 0.2, 0.3]
+  sigma0_grid: [0.01, 0.03, 0.1, 0.3, 1.0]
+  sigma_top: 0.5            # largest noise level the study prices (the allocation grid's top)
+  scenarios:
+    digital_bits_8: {bits_reference: 8, class: literature-informed}
+    digital_bits_4: {bits_reference: 4, class: literature-informed}
+    low_saving: {kappa: 0.02, sigma0: 1.0, class: hypothetical}
+    default: {kappa: 0.15, sigma0: 0.1, class: hypothetical}
+    high_saving: {kappa: 0.2, sigma0: 0.01, class: hypothetical}
+    adversarial_inadmissible: {kappa: 0.3, sigma0: 0.01, class: stress-test}
+  thermal_sigma_ref: [0.01, 0.03, 0.1]
+  utility_lambda_pp: [1.0, 2.0, 5.0, 10.0, 20.0, 50.0]
+
+analysis:
+  primary_cell: C_cifar10
+  primary_level: 0.95
+  level: 0.9875
+  h7_sigma: 0.1
+  h7_margin_pp: 1.0
+  equivalence_pp: 0.5
+  crossover_delta_pp: 1.0
+  crossover_saving_threshold: 0.10
+  s3_baselines: [dropout_0.1, dropout_0.3, wd_x5, long_x1.5, swa, batch_small]
+
+energy:
+  cells: [B_mnist, C_cifar10]
+  seeds: [200, 201, 202, 203, 204]   # REPLICATION (original 0 to 4)
+  sigma_ref: 0.1
+  infer_examples: 5000
+  item_seconds: 8.0
+  idle_seconds: 30.0
+  reference_windows: 3
+  reference_seconds: 5.0
+  quiet_cpu_percent: 15.0
+  cooldown_seconds: 120.0
+  max_block_reference_cv: 0.10
+  max_median_foreign_cores: 2.0
+  min_valid_block_fraction: 0.8
